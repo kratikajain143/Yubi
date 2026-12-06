@@ -1,7 +1,7 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Kratika Jain
 **Institution & Roll Identifier:** Vellore Institute of Technology,Vellore|23BBS0149
-**GitHub Repository Link:** [https://github.com/kratikajain143/High-Precision-Bond-Pricing-Engine.git]
+**GitHub Repository Link:** [https://github.com/kratikajain143/Yubi]
 **Target Commit Hash:** [Exact 7-to-40 Character Commit SHA]
 
 ## 1. Problem Definition
