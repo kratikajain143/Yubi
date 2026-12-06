@@ -1,0 +1,11 @@
+services:
+  bond-pricing-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: yubi-bond-pricing-engine:1.0.0
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

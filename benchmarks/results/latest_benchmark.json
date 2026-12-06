@@ -1,0 +1,170 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-05T06:36:38.614574+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.1",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cpu_cores_logical": 12,
+    "ram_total_gb": 15.34,
+    "dependencies": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1"
+    },
+    "batch_size": 10000
+  },
+  "benchmarks": [
+    {
+      "scale": 100,
+      "reference_decimal": {
+        "scale": 100,
+        "repeats": 4,
+        "succeeded": 100,
+        "failed": 0,
+        "mean_ms": 190.3949,
+        "p50_ms": 190.7101,
+        "p95_ms": 194.5376,
+        "p99_ms": 194.7311,
+        "per_bond_us": 1903.9495,
+        "throughput_bonds_per_sec": 525.22,
+        "peak_traced_memory_mb": 0.223
+      },
+      "batch_scalar_float": {
+        "scale": 100,
+        "repeats": 5,
+        "succeeded": 100,
+        "failed": 0,
+        "mean_ms": 11.0333,
+        "p50_ms": 10.9737,
+        "p95_ms": 11.299,
+        "p99_ms": 11.3084,
+        "per_bond_us": 110.3328,
+        "throughput_bonds_per_sec": 9063.49,
+        "peak_traced_memory_mb": 0.043
+      },
+      "vectorized_numpy": {
+        "scale": 100,
+        "repeats": 5,
+        "succeeded": 100,
+        "failed": 0,
+        "mean_ms": 11.5069,
+        "p50_ms": 11.4639,
+        "p95_ms": 12.0235,
+        "p99_ms": 12.0936,
+        "per_bond_us": 115.0692,
+        "throughput_bonds_per_sec": 8690.42,
+        "peak_traced_memory_mb": 1.078
+      },
+      "speedup_vectorized_vs_reference": 16.55,
+      "speedup_vectorized_vs_scalar": 0.96
+    },
+    {
+      "scale": 1000,
+      "reference_decimal": {
+        "scale": 1000,
+        "repeats": 4,
+        "succeeded": 1000,
+        "failed": 0,
+        "mean_ms": 1923.1886,
+        "p50_ms": 1928.8378,
+        "p95_ms": 1938.4446,
+        "p99_ms": 1939.1958,
+        "per_bond_us": 1923.1886,
+        "throughput_bonds_per_sec": 519.97,
+        "peak_traced_memory_mb": 1.156
+      },
+      "batch_scalar_float": {
+        "scale": 1000,
+        "repeats": 5,
+        "succeeded": 1000,
+        "failed": 0,
+        "mean_ms": 112.7431,
+        "p50_ms": 112.0916,
+        "p95_ms": 115.2697,
+        "p99_ms": 115.2881,
+        "per_bond_us": 112.7431,
+        "throughput_bonds_per_sec": 8869.73,
+        "peak_traced_memory_mb": 0.403
+      },
+      "vectorized_numpy": {
+        "scale": 1000,
+        "repeats": 5,
+        "succeeded": 1000,
+        "failed": 0,
+        "mean_ms": 115.7475,
+        "p50_ms": 115.2164,
+        "p95_ms": 122.3145,
+        "p99_ms": 123.6475,
+        "per_bond_us": 115.7475,
+        "throughput_bonds_per_sec": 8639.5,
+        "peak_traced_memory_mb": 10.305
+      },
+      "speedup_vectorized_vs_reference": 16.62,
+      "speedup_vectorized_vs_scalar": 0.97
+    },
+    {
+      "scale": 10000,
+      "reference_decimal": null,
+      "batch_scalar_float": {
+        "scale": 10000,
+        "repeats": 3,
+        "succeeded": 10000,
+        "failed": 0,
+        "mean_ms": 1181.5666,
+        "p50_ms": 1162.2717,
+        "p95_ms": 1224.2944,
+        "p99_ms": 1229.8075,
+        "per_bond_us": 118.1567,
+        "throughput_bonds_per_sec": 8463.34,
+        "peak_traced_memory_mb": 4.081
+      },
+      "vectorized_numpy": {
+        "scale": 10000,
+        "repeats": 3,
+        "succeeded": 10000,
+        "failed": 0,
+        "mean_ms": 1277.6662,
+        "p50_ms": 1246.9541,
+        "p95_ms": 1374.2612,
+        "p99_ms": 1385.5774,
+        "per_bond_us": 127.7666,
+        "throughput_bonds_per_sec": 7826.77,
+        "peak_traced_memory_mb": 102.724
+      },
+      "speedup_vectorized_vs_reference": null,
+      "speedup_vectorized_vs_scalar": 0.92
+    },
+    {
+      "scale": 100000,
+      "reference_decimal": null,
+      "batch_scalar_float": {
+        "scale": 100000,
+        "repeats": 2,
+        "succeeded": 100000,
+        "failed": 0,
+        "mean_ms": 12187.5081,
+        "p50_ms": 12187.5081,
+        "p95_ms": 12366.0378,
+        "p99_ms": 12381.9071,
+        "per_bond_us": 121.8751,
+        "throughput_bonds_per_sec": 8205.12,
+        "peak_traced_memory_mb": 40.809
+      },
+      "vectorized_numpy": {
+        "scale": 100000,
+        "repeats": 2,
+        "succeeded": 100000,
+        "failed": 0,
+        "mean_ms": 12738.311,
+        "p50_ms": 12738.311,
+        "p95_ms": 12814.7839,
+        "p99_ms": 12821.5815,
+        "per_bond_us": 127.3831,
+        "throughput_bonds_per_sec": 7850.33,
+        "peak_traced_memory_mb": 1027.295
+      },
+      "speedup_vectorized_vs_reference": null,
+      "speedup_vectorized_vs_scalar": 0.96
+    }
+  ]
+}
